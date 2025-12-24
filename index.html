@@ -1,0 +1,588 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portofolio Profesional - [Nama Anda]</title>
+    <!-- Memuat Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Konfigurasi Kustom Tailwind: Warna Oranye Khas -->
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        'primary-orange': '#FF7A00', // Oranye yang cerah dan khas
+                        'secondary-dark': '#1F2937', // Abu-abu gelap untuk latar belakang
+                        'light-bg': '#F9FAFB',
+                    },
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                    },
+                }
+            }
+        }
+    </script>
+    <!-- Styling kustom untuk tombol "Back to Top" dan elemen lainnya -->
+    <style>
+        /* Gaya dasar untuk smooth scrolling */
+        html {
+            scroll-behavior: smooth;
+        }
+        /* Gaya untuk tombol Back to Top */
+        #backToTop {
+            transition: opacity 300ms, visibility 300ms;
+        }
+    </style>
+</head>
+<body class="font-sans text-gray-800 bg-white">
+
+    <!-- Tombol Kembali ke Atas (Back to Top) -->
+    <button id="backToTop" 
+            class="fixed bottom-6 right-6 p-4 rounded-full bg-primary-orange text-white shadow-lg 
+                   hover:bg-orange-700 focus:outline-none focus:ring-4 focus:ring-primary-orange/50 
+                   z-50 opacity-0 invisible transition-all duration-300">
+        <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 10l7-7m0 0l7 7m-7-7v18"></path>
+        </svg>
+    </button>
+
+    <!-- Header & Navigasi -->
+    <header class="sticky top-0 z-40 bg-white shadow-md">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-20">
+                <a href="#home" class="text-2xl font-bold text-primary-orange">
+                    [Nama Anda]
+                </a>
+                <!-- Navigasi Desktop -->
+                <nav class="hidden md:flex space-x-8 font-medium">
+                    <a href="#home" class="text-gray-600 hover:text-primary-orange transition duration-150">Home</a>
+                    <a href="#about" class="text-gray-600 hover:text-primary-orange transition duration-150">About</a>
+                    <a href="#services" class="text-gray-600 hover:text-primary-orange transition duration-150">Services</a>
+                    <a href="#features" class="text-gray-600 hover:text-primary-orange transition duration-150">Features</a>
+                    <a href="#project" class="text-gray-600 hover:text-primary-orange transition duration-150">Project</a>
+                    <a href="#team" class="text-gray-600 hover:text-primary-orange transition duration-150">Team</a>
+                    <a href="#pricing" class="text-gray-600 hover:text-primary-orange transition duration-150">Pricing</a>
+                    <a href="#testimonials" class="text-gray-600 hover:text-primary-orange transition duration-150">Testimonials</a>
+                    <a href="#faq" class="text-gray-600 hover:text-primary-orange transition duration-150">FAQ</a>
+                    <a href="#blog" class="text-gray-600 hover:text-primary-orange transition duration-150">Blog</a>
+                    <a href="#contact" class="px-4 py-2 bg-primary-orange text-white rounded-lg hover:bg-orange-700 transition duration-150">Contact</a>
+                </nav>
+                <!-- Tombol Menu Mobile (Placeholder) -->
+                <button class="md:hidden text-gray-600 hover:text-primary-orange">
+                    <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"></path>
+                    </svg>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <!-- Home / Hero Section -->
+        <section id="home" class="pt-24 pb-32 bg-secondary-dark text-white" style="background-image: url('https://placehold.co/1920x800/2A374A/FFFFFF?text=Latar+Belakang+Gelap+Profesional'); background-size: cover; background-position: center;">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col md:flex-row items-center">
+                <div class="md:w-1/2 space-y-6 text-center md:text-left">
+                    <p class="text-lg text-primary-orange font-semibold uppercase tracking-wider">Desainer Kreatif & Developer</p>
+                    <h1 class="text-5xl md:text-7xl font-extrabold leading-tight">
+                        Wujudkan <span class="text-primary-orange">Ide</span> Anda Menjadi Nyata.
+                    </h1>
+                    <p class="text-xl text-gray-300">
+                        Saya adalah profesional yang bersemangat dalam membangun solusi digital yang indah dan fungsional. Mari bekerja sama!
+                    </p>
+                    <div class="flex justify-center md:justify-start space-x-4 pt-4">
+                        <a href="#project" class="px-8 py-3 bg-primary-orange text-white font-semibold rounded-xl shadow-xl hover:bg-orange-700 transition duration-300 transform hover:scale-105">
+                            Lihat Portofolio
+                        </a>
+                        <a href="#contact" class="px-8 py-3 bg-white text-secondary-dark font-semibold rounded-xl shadow-xl hover:bg-gray-200 transition duration-300 transform hover:scale-105">
+                            Hubungi Saya
+                        </a>
+                    </div>
+                </div>
+                <div class="md:w-1/2 mt-12 md:mt-0 flex justify-center">
+                    <img src="https://placehold.co/400x400/FF7A00/FFFFFF?text=Foto+Profil" alt="" class="w-64 h-64 md:w-96 md:h-96 object-cover rounded-full shadow-2xl border-4 border-primary-orange/50">
+                </div>
+            </div>
+        </section>
+
+        <!-- About Section -->
+        <section id="about" class="py-20 bg-light-bg">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="text-center mb-16">
+                    <h2 class="text-4xl font-bold text-secondary-dark">Tentang Saya</h2>
+                    <p class="mt-4 text-xl text-gray-600">Jejak langkah dan latar belakang profesional saya.</p>
+                </div>
+                <div class="grid md:grid-cols-2 gap-12 items-center">
+                    <div class="space-y-6">
+                        <p class="text-lg text-gray-700">
+                            Saya telah berkecimpung di dunia pengembangan web dan desain selama lebih dari 5 tahun. Spesialisasi saya meliputi pembuatan aplikasi web yang responsif, *user-friendly*, dan dioptimalkan untuk kinerja tinggi. Saya selalu mengikuti tren teknologi terbaru untuk memastikan setiap proyek yang saya tangani adalah solusi terbaik dan paling modern.
+                        </p>
+                        <ul class="space-y-3 text-gray-700">
+                            <li class="flex items-center"><svg class="w-6 h-6 mr-2 text-primary-orange" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"></path></svg>Fokus pada Kualitas Kode</li>
+                            <li class="flex items-center"><svg class="w-6 h-6 mr-2 text-primary-orange" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"></path></svg>Desain Responsif (Mobile-First)</li>
+                            <li class="flex items-center"><svg class="w-6 h-6 mr-2 text-primary-orange" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"></path></svg>Pendekatan Berorientasi Solusi</li>
+                        </ul>
+                    </div>
+                    <div class="p-6 bg-white rounded-xl shadow-lg">
+                        <h3 class="text-2xl font-semibold mb-4 text-primary-orange">Keterampilan Utama</h3>
+                        <div class="space-y-3">
+                            <div>
+                                <p class="text-sm font-medium text-gray-700">HTML & CSS (Tailwind, SASS)</p>
+                                <div class="w-full bg-gray-200 rounded-full h-2.5 mt-1">
+                                    <div class="h-2.5 rounded-full bg-primary-orange" style="width: 95%"></div>
+                                </div>
+                            </div>
+                            <div>
+                                <p class="text-sm font-medium text-gray-700">JavaScript (React, Vue.js)</p>
+                                <div class="w-full bg-gray-200 rounded-full h-2.5 mt-1">
+                                    <div class="h-2.5 rounded-full bg-primary-orange" style="width: 90%"></div>
+                                </div>
+                            </div>
+                            <div>
+                                <p class="text-sm font-medium text-gray-700">Backend (Node.js, Firebase)</p>
+                                <div class="w-full bg-gray-200 rounded-full h-2.5 mt-1">
+                                    <div class="h-2.5 rounded-full bg-primary-orange" style="width: 85%"></div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Services Section -->
+        <section id="services" class="py-20 bg-white">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="text-center mb-16">
+                    <h2 class="text-4xl font-bold text-secondary-dark">Layanan yang Saya Tawarkan</h2>
+                    <p class="mt-4 text-xl text-gray-600">Solusi digital komprehensif untuk bisnis Anda.</p>
+                </div>
+                <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-8">
+                    <!-- Service 1 -->
+                    <div class="p-8 bg-light-bg rounded-xl shadow-lg hover:shadow-xl transition duration-300 border-t-4 border-primary-orange">
+                        <div class="p-3 inline-flex items-center justify-center rounded-full bg-primary-orange/20 text-primary-orange mb-4">
+                            <svg class="w-8 h-8" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9.75 17L9 20l-1 1h8l-1-1v-3.25m-7.5 0h15a2.25 2.25 0 002.25-2.25v-1.5a2.25 2.25 0 00-2.25-2.25h-15a2.25 2.25 0 00-2.25 2.25v1.5a2.25 2.25 0 002.25 2.25z"></path></svg>
+                        </div>
+                        <h3 class="text-xl font-semibold mb-3 text-secondary-dark">Pengembangan Web Kustom</h3>
+                        <p class="text-gray-600">Membangun situs web dan aplikasi dari nol sesuai kebutuhan spesifik Anda menggunakan teknologi modern.</p>
+                    </div>
+                    <!-- Service 2 -->
+                    <div class="p-8 bg-light-bg rounded-xl shadow-lg hover:shadow-xl transition duration-300 border-t-4 border-primary-orange">
+                        <div class="p-3 inline-flex items-center justify-center rounded-full bg-primary-orange/20 text-primary-orange mb-4">
+                            <svg class="w-8 h-8" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 21h7a2 2 0 002-2V9.414a1 1 0 00-.293-.707l-5.414-5.414a1 1 0 00-.707-.293H7a2 2 0 00-2 2v11a2 2 0 002 2z"></path></svg>
+                        </div>
+                        <h3 class="text-xl font-semibold mb-3 text-secondary-dark">Desain UX/UI Responsif</h3>
+                        <p class="text-gray-600">Menciptakan antarmuka yang intuitif dan menarik, memastikan pengalaman pengguna yang mulus di berbagai perangkat.</p>
+                    </div>
+                    <!-- Service 3 -->
+                    <div class="p-8 bg-light-bg rounded-xl shadow-lg hover:shadow-xl transition duration-300 border-t-4 border-primary-orange">
+                        <div class="p-3 inline-flex items-center justify-center rounded-full bg-primary-orange/20 text-primary-orange mb-4">
+                            <svg class="w-8 h-8" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 16v1a3 3 0 003 3h10a3 3 0 003-3v-1m-4-8l-4-4m0 0L8 8m4-4v12"></path></svg>
+                        </div>
+                        <h3 class="text-xl font-semibold mb-3 text-secondary-dark">Optimalisasi Kinerja & SEO</h3>
+                        <p class="text-gray-600">Memastikan situs Anda dimuat dengan cepat dan dioptimalkan untuk mesin pencari, meningkatkan visibilitas online.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Features Section -->
+        <section id="features" class="py-20 bg-secondary-dark text-white">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="text-center mb-16">
+                    <h2 class="text-4xl font-bold">Mengapa Memilih Saya?</h2>
+                    <p class="mt-4 text-xl text-gray-300">Fitur inti yang mendefinisikan pekerjaan saya.</p>
+                </div>
+                <div class="grid md:grid-cols-3 gap-10">
+                    <!-- Feature 1 -->
+                    <div class="text-center p-6 bg-secondary-dark/70 border-2 border-primary-orange/50 rounded-xl hover:bg-secondary-dark transition duration-300">
+                        <svg class="w-12 h-12 mx-auto text-primary-orange mb-4" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 10V3L4 14h7v7l9-11h-7z"></path></svg>
+                        <h3 class="text-xl font-semibold mb-2">Kinerja Secepat Kilat</h3>
+                        <p class="text-gray-400">Saya membangun situs yang dioptimalkan untuk kecepatan pemuatan maksimal, menjamin retensi pengguna yang lebih baik.</p>
+                    </div>
+                    <!-- Feature 2 -->
+                    <div class="text-center p-6 bg-secondary-dark/70 border-2 border-primary-orange/50 rounded-xl hover:bg-secondary-dark transition duration-300">
+                        <svg class="w-12 h-12 mx-auto text-primary-orange mb-4" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2l4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.048A12.01 12.01 0 002.944 12c.045 4.093 1.272 7.784 3.737 10.063a14.542 14.542 0 005.32 2.822c.162.037.332.037.494 0a14.542 14.542 0 005.32-2.822c2.465-2.279 3.792-5.97 3.737-10.063a12.01 12.01 0 00-2.556-9.016z"></path></svg>
+                        <h3 class="text-xl font-semibold mb-2">Keamanan Terjamin</h3>
+                        <p class="text-gray-400">Mengimplementasikan praktik keamanan terbaik di industri untuk melindungi data dan aplikasi Anda dari ancaman.</p>
+                    </div>
+                    <!-- Feature 3 -->
+                    <div class="text-center p-6 bg-secondary-dark/70 border-2 border-primary-orange/50 rounded-xl hover:bg-secondary-dark transition duration-300">
+                        <svg class="w-12 h-12 mx-auto text-primary-orange mb-4" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8c1.657 0 3 .895 3 2s-1.343 2-3 2v2m0-2v2m0 0a2 2 0 100 4 2 2 0 000-4z"></path></svg>
+                        <h3 class="text-xl font-semibold mb-2">Harga Transparan</h3>
+                        <p class="text-gray-400">Penawaran harga yang jelas tanpa biaya tersembunyi, memastikan kemitraan yang jujur dan adil.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Project Section -->
+        <section id="project" class="py-20 bg-light-bg">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="text-center mb-16">
+                    <h2 class="text-4xl font-bold text-secondary-dark">Proyek Terbaru</h2>
+                    <p class="mt-4 text-xl text-gray-600">Beberapa karya pilihan yang menunjukkan kemampuan saya.</p>
+                </div>
+                <div class="grid md:grid-cols-3 gap-8">
+                    <!-- Project 1 -->
+                    <div class="bg-white rounded-xl shadow-lg overflow-hidden transition duration-300 hover:shadow-2xl">
+                        <img src="https://placehold.co/600x400/FF7A00/FFFFFF?text=Sistem+Manajemen" alt="[Image of Management System Project]" class="w-full h-48 object-cover">
+                        <div class="p-6">
+                            <h4 class="text-xl font-semibold text-secondary-dark">Sistem Manajemen Inventory</h4>
+                            <p class="text-primary-orange mb-3">#React #NodeJS #Firestore</p>
+                            <p class="text-gray-600">Aplikasi web kompleks untuk melacak inventaris dan pesanan secara real-time.</p>
+                        </div>
+                    </div>
+                    <!-- Project 2 -->
+                    <div class="bg-white rounded-xl shadow-lg overflow-hidden transition duration-300 hover:shadow-2xl">
+                        <img src="https://placehold.co/600x400/F5A623/FFFFFF?text=Landing+Page+Startup" alt="[Image of Startup Landing Page]" class="w-full h-48 object-cover">
+                        <div class="p-6">
+                            <h4 class="text-xl font-semibold text-secondary-dark">Landing Page Startup</h4>
+                            <p class="text-primary-orange mb-3">#HTML #TailwindCSS #JS</p>
+                            <p class="text-gray-600">Desain konversi tinggi dengan fokus pada kecepatan dan responsivitas untuk *product launch*.</p>
+                        </div>
+                    </div>
+                    <!-- Project 3 -->
+                    <div class="bg-white rounded-xl shadow-lg overflow-hidden transition duration-300 hover:shadow-2xl">
+                        <img src="https://placehold.co/600x400/F7931E/FFFFFF?text=Aplikasi+Mobile+Web" alt="[Image of Mobile Web App]" class="w-full h-48 object-cover">
+                        <div class="p-6">
+                            <h4 class="text-xl font-semibold text-secondary-dark">Aplikasi Web Mobile-First</h4>
+                            <p class="text-primary-orange mb-3">#VueJS #PWA</p>
+                            <p class="text-gray-600">Pengembangan Progresif Web App (PWA) yang berfungsi seperti aplikasi mobile asli.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Team Section -->
+        <section id="team" class="py-20 bg-white">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="text-center mb-16">
+                    <h2 class="text-4xl font-bold text-secondary-dark">Tim Saya (Atau Partner Kolaborasi)</h2>
+                    <p class="mt-4 text-xl text-gray-600">Tim kecil namun efektif yang siap mendukung proyek besar.</p>
+                </div>
+                <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-8">
+                    <!-- Team Member 1 -->
+                    <div class="text-center p-6 rounded-xl shadow-lg bg-light-bg">
+                        <img src="https://placehold.co/150x150/FF7A00/FFFFFF?text=Anggota+1" alt="" class="w-32 h-32 rounded-full mx-auto object-cover mb-4 border-4 border-primary-orange/50">
+                        <h4 class="text-xl font-semibold text-secondary-dark">Budi Santoso</h4>
+                        <p class="text-primary-orange mb-3">Lead Developer</p>
+                        <p class="text-gray-600 text-sm">Spesialis dalam arsitektur Backend yang skalabel.</p>
+                    </div>
+                    <!-- Team Member 2 -->
+                    <div class="text-center p-6 rounded-xl shadow-lg bg-light-bg">
+                        <img src="https://placehold.co/150x150/F5A623/FFFFFF?text=Anggota+2" alt="" class="w-32 h-32 rounded-full mx-auto object-cover mb-4 border-4 border-primary-orange/50">
+                        <h4 class="text-xl font-semibold text-secondary-dark">Citra Dewi</h4>
+                        <p class="text-primary-orange mb-3">UX/UI Designer</p>
+                        <p class="text-gray-600 text-sm">Fokus pada desain yang berpusat pada pengalaman pengguna.</p>
+                    </div>
+                    <!-- Team Member 3 -->
+                    <div class="text-center p-6 rounded-xl shadow-lg bg-light-bg">
+                        <img src="https://placehold.co/150x150/F7931E/FFFFFF?text=Anggota+3" alt="" class="w-32 h-32 rounded-full mx-auto object-cover mb-4 border-4 border-primary-orange/50">
+                        <h4 class="text-xl font-semibold text-secondary-dark">Agus Purnama</h4>
+                        <p class="text-primary-orange mb-3">Frontend Expert</p>
+                        <p class="text-gray-600 text-sm">Mahir dalam framework JavaScript modern dan styling.</p>
+                    </div>
+                    <!-- Team Member 4 -->
+                    <div class="text-center p-6 rounded-xl shadow-lg bg-light-bg">
+                        <img src="https://placehold.co/150x150/FF8C00/FFFFFF?text=Anggota+4" alt="" class="w-32 h-32 rounded-full mx-auto object-cover mb-4 border-4 border-primary-orange/50">
+                        <h4 class="text-xl font-semibold text-secondary-dark">Rina Zahra</h4>
+                        <p class="text-primary-orange mb-3">Quality Assurance</p>
+                        <p class="text-gray-600 text-sm">Memastikan setiap produk berjalan sempurna tanpa bug.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Pricing Section -->
+        <section id="pricing" class="py-20 bg-secondary-dark text-white">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="text-center mb-16">
+                    <h2 class="text-4xl font-bold">Pilihan Harga Fleksibel</h2>
+                    <p class="mt-4 text-xl text-gray-300">Pilih paket yang paling sesuai dengan kebutuhan proyek Anda.</p>
+                </div>
+                <div class="grid md:grid-cols-3 gap-8">
+                    <!-- Pricing Card 1 (Starter) -->
+                    <div class="bg-white text-secondary-dark p-8 rounded-xl shadow-2xl transition duration-300 transform hover:scale-105">
+                        <p class="text-2xl font-bold text-primary-orange mb-4">Starter</p>
+                        <h3 class="text-4xl font-extrabold mb-6">Rp 5 Jt<span class="text-xl font-normal text-gray-500"> / Project</span></h3>
+                        <ul class="space-y-3 mb-8 text-gray-600">
+                            <li class="flex items-center"><svg class="w-5 h-5 mr-2 text-primary-orange" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"></path></svg>Satu Landing Page Statis</li>
+                            <li class="flex items-center"><svg class="w-5 h-5 mr-2 text-primary-orange" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"></path></svg>Desain Responsif Dasar</li>
+                            <li class="flex items-center text-gray-400"><svg class="w-5 h-5 mr-2" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zM8.707 7.293a1 1 0 00-1.414 1.414L8.586 10l-1.293 1.293a1 1 0 101.414 1.414L10 11.414l1.293 1.293a1 1 0 001.414-1.414L11.414 10l1.293-1.293a1 1 0 00-1.414-1.414L10 8.586 8.707 7.293z" clip-rule="evenodd"></path></svg>Dukungan Premium (Tidak Termasuk)</li>
+                        </ul>
+                        <a href="#contact" class="block w-full text-center py-3 bg-primary-orange text-white font-semibold rounded-xl hover:bg-orange-700 transition duration-300">Pilih Paket</a>
+                    </div>
+                    <!-- Pricing Card 2 (Pro - Recommended) -->
+                    <div class="bg-white text-secondary-dark p-8 rounded-xl shadow-2xl border-4 border-primary-orange transition duration-300 transform scale-105">
+                        <p class="text-2xl font-bold text-primary-orange mb-4">Profesional</p>
+                        <h3 class="text-4xl font-extrabold mb-6">Rp 15 Jt<span class="text-xl font-normal text-gray-500"> / Project</span></h3>
+                        <ul class="space-y-3 mb-8 text-gray-600">
+                            <li class="flex items-center"><svg class="w-5 h-5 mr-2 text-primary-orange" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"></path></svg>Pengembangan Web Penuh</li>
+                            <li class="flex items-center"><svg class="w-5 h-5 mr-2 text-primary-orange" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"></path></svg>Integrasi CMS (Opsional)</li>
+                            <li class="flex items-center"><svg class="w-5 h-5 mr-2 text-primary-orange" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"></path></svg>Dukungan Teknis 3 Bulan</li>
+                        </ul>
+                        <a href="#contact" class="block w-full text-center py-3 bg-primary-orange text-white font-semibold rounded-xl hover:bg-orange-700 transition duration-300">Pilih Paket</a>
+                    </div>
+                    <!-- Pricing Card 3 (Enterprise) -->
+                    <div class="bg-white text-secondary-dark p-8 rounded-xl shadow-2xl transition duration-300 transform hover:scale-105">
+                        <p class="text-2xl font-bold text-primary-orange mb-4">Enterprise</p>
+                        <h3 class="text-4xl font-extrabold mb-6">Hubungi Saya<span class="text-xl font-normal text-gray-500"> / Custom</span></h3>
+                        <ul class="space-y-3 mb-8 text-gray-600">
+                            <li class="flex items-center"><svg class="w-5 h-5 mr-2 text-primary-orange" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"></path></svg>Sistem Aplikasi Kompleks</li>
+                            <li class="flex items-center"><svg class="w-5 h-5 mr-2 text-primary-orange" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"></path></svg>Integrasi API & Database Lanjutan</li>
+                            <li class="flex items-center"><svg class="w-5 h-5 mr-2 text-primary-orange" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"></path></svg>Konsultasi & Support Eksklusif</li>
+                        </ul>
+                        <a href="#contact" class="block w-full text-center py-3 bg-primary-orange text-white font-semibold rounded-xl hover:bg-orange-700 transition duration-300">Pilih Paket</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Testimonials Section -->
+        <section id="testimonials" class="py-20 bg-light-bg">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="text-center mb-16">
+                    <h2 class="text-4xl font-bold text-secondary-dark">Apa Kata Klien Saya</h2>
+                    <p class="mt-4 text-xl text-gray-600">Bukti keberhasilan proyek dari mitra yang puas.</p>
+                </div>
+                <div class="grid md:grid-cols-2 gap-8">
+                    <!-- Testimonial 1 -->
+                    <div class="bg-white p-8 rounded-xl shadow-lg border-t-4 border-primary-orange/50">
+                        <p class="text-lg italic text-gray-700 mb-6">"Kualitas kerjanya luar biasa, situs kami berjalan sangat cepat dan desainnya modern. Komunikasi selama proyek juga sangat lancar dan profesional."</p>
+                        <div class="flex items-center">
+                            <img src="https://placehold.co/60x60/FF7A00/FFFFFF?text=A1" alt="" class="w-12 h-12 rounded-full mr-4">
+                            <div>
+                                <p class="font-semibold text-secondary-dark">Joko Susilo</p>
+                                <p class="text-sm text-primary-orange">CEO, Techindo Group</p>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Testimonial 2 -->
+                    <div class="bg-white p-8 rounded-xl shadow-lg border-t-4 border-primary-orange/50">
+                        <p class="text-lg italic text-gray-700 mb-6">"Sangat responsif dan mampu memberikan solusi yang tepat untuk kebutuhan kompleks kami. Hasil akhirnya melebihi ekspektasi kami!"</p>
+                        <div class="flex items-center">
+                            <img src="https://placehold.co/60x60/F5A623/FFFFFF?text=A2" alt="" class="w-12 h-12 rounded-full mr-4">
+                            <div>
+                                <p class="font-semibold text-secondary-dark">Maria Chandra</p>
+                                <p class="text-sm text-primary-orange">Marketing Director, Sinergi Kreatif</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- FAQ Section -->
+        <section id="faq" class="py-20 bg-white">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="text-center mb-16">
+                    <h2 class="text-4xl font-bold text-secondary-dark">Pertanyaan yang Sering Diajukan (FAQ)</h2>
+                    <p class="mt-4 text-xl text-gray-600">Temukan jawaban cepat untuk pertanyaan umum.</p>
+                </div>
+                <div class="max-w-4xl mx-auto space-y-4">
+                    <!-- FAQ Item 1 -->
+                    <div class="border border-gray-200 rounded-xl overflow-hidden shadow-sm">
+                        <button class="w-full text-left p-4 flex justify-between items-center text-secondary-dark font-semibold bg-gray-50 hover:bg-gray-100 transition duration-150" onclick="toggleFaq(1)">
+                            <span>Berapa lama waktu yang dibutuhkan untuk menyelesaikan proyek?</span>
+                            <span id="icon-1">+</span>
+                        </button>
+                        <div id="content-1" class="hidden p-4 text-gray-700 bg-white">
+                            Waktu pengerjaan sangat bervariasi tergantung kompleksitas. Untuk landing page sederhana, sekitar 2-4 minggu. Untuk aplikasi kustom, bisa mencapai 8-12 minggu atau lebih.
+                        </div>
+                    </div>
+                    <!-- FAQ Item 2 -->
+                    <div class="border border-gray-200 rounded-xl overflow-hidden shadow-sm">
+                        <button class="w-full text-left p-4 flex justify-between items-center text-secondary-dark font-semibold bg-gray-50 hover:bg-gray-100 transition duration-150" onclick="toggleFaq(2)">
+                            <span>Apakah Anda menyediakan layanan pemeliharaan setelah proyek selesai?</span>
+                            <span id="icon-2">+</span>
+                        </button>
+                        <div id="content-2" class="hidden p-4 text-gray-700 bg-white">
+                            Ya, saya menawarkan paket pemeliharaan dan dukungan pasca-peluncuran untuk memastikan situs Anda selalu berjalan optimal dan aman.
+                        </div>
+                    </div>
+                    <!-- FAQ Item 3 -->
+                    <div class="border border-gray-200 rounded-xl overflow-hidden shadow-sm">
+                        <button class="w-full text-left p-4 flex justify-between items-center text-secondary-dark font-semibold bg-gray-50 hover:bg-gray-100 transition duration-150" onclick="toggleFaq(3)">
+                            <span>Teknologi apa yang paling sering Anda gunakan?</span>
+                            <span id="icon-3">+</span>
+                        </button>
+                        <div id="content-3" class="hidden p-4 text-gray-700 bg-white">
+                            Untuk Frontend, saya sangat mahir di HTML, Tailwind CSS, JavaScript, dan React/Vue.js. Untuk Backend, saya sering menggunakan Node.js dan Firebase/Firestore.
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Blog Section -->
+        <section id="blog" class="py-20 bg-light-bg">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="text-center mb-16">
+                    <h2 class="text-4xl font-bold text-secondary-dark">Artikel Blog Terbaru</h2>
+                    <p class="mt-4 text-xl text-gray-600">Wawasan dan pemikiran tentang teknologi dan desain.</p>
+                </div>
+                <div class="grid md:grid-cols-3 gap-8">
+                    <!-- Blog Post 1 -->
+                    <div class="bg-white rounded-xl shadow-lg overflow-hidden">
+                        <img src="https://placehold.co/600x400/FF7A00/FFFFFF?text=Tren+Web+2025" alt="" class="w-full h-48 object-cover">
+                        <div class="p-6">
+                            <p class="text-sm text-primary-orange mb-2">Web Development | 12 Des 2025</p>
+                            <h4 class="text-xl font-semibold mb-3 text-secondary-dark hover:text-primary-orange transition duration-150">
+                                <a href="#">5 Tren Utama Web Development di Tahun 2025</a>
+                            </h4>
+                            <p class="text-gray-600 text-sm">Pelajari teknologi yang akan mendominasi dan bagaimana Anda harus mempersiapkan situs Anda.</p>
+                        </div>
+                    </div>
+                    <!-- Blog Post 2 -->
+                    <div class="bg-white rounded-xl shadow-lg overflow-hidden">
+                        <img src="https://placehold.co/600x400/F5A623/FFFFFF?text=Desain+Minimalis" alt="" class="w-full h-48 object-cover">
+                        <div class="p-6">
+                            <p class="text-sm text-primary-orange mb-2">Desain UX/UI | 5 Des 2025</p>
+                            <h4 class="text-xl font-semibold mb-3 text-secondary-dark hover:text-primary-orange transition duration-150">
+                                <a href="#">Kekuatan Desain Minimalis untuk Konversi Tinggi</a>
+                            </h4>
+                            <p class="text-gray-600 text-sm">Mengapa menghilangkan elemen yang tidak perlu dapat meningkatkan fokus pengguna dan penjualan.</p>
+                        </div>
+                    </div>
+                    <!-- Blog Post 3 -->
+                    <div class="bg-white rounded-xl shadow-lg overflow-hidden">
+                        <img src="https://placehold.co/600x400/F7931E/FFFFFF?text=Optimasi+Kecepatan" alt="" class="w-full h-48 object-cover">
+                        <div class="p-6">
+                            <p class="text-sm text-primary-orange mb-2">Optimalisasi | 28 Nov 2025</p>
+                            <h4 class="text-xl font-semibold mb-3 text-secondary-dark hover:text-primary-orange transition duration-150">
+                                <a href="#">Panduan Lengkap untuk Mengoptimalkan Kecepatan Situs Web</a>
+                            </h4>
+                            <p class="text-gray-600 text-sm">Tips dan trik praktis untuk mendapatkan skor 100/100 di Google PageSpeed Insights.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="py-20 bg-secondary-dark text-white">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="text-center mb-16">
+                    <h2 class="text-4xl font-bold">Mari Kita Mulai Proyek Anda</h2>
+                    <p class="mt-4 text-xl text-gray-300">Hubungi saya untuk konsultasi gratis dan penawaran harga.</p>
+                </div>
+                <div class="max-w-3xl mx-auto bg-white p-8 md:p-12 rounded-xl shadow-2xl">
+                    <form action="#" method="POST" class="space-y-6">
+                        <div class="grid sm:grid-cols-2 gap-6">
+                            <input type="text" name="name" placeholder="Nama Lengkap Anda" required
+                                class="w-full p-3 border border-gray-300 rounded-lg focus:ring-primary-orange focus:border-primary-orange text-secondary-dark">
+                            <input type="email" name="email" placeholder="Alamat Email" required
+                                class="w-full p-3 border border-gray-300 rounded-lg focus:ring-primary-orange focus:border-primary-orange text-secondary-dark">
+                        </div>
+                        <input type="text" name="subject" placeholder="Subjek / Jenis Proyek" required
+                            class="w-full p-3 border border-gray-300 rounded-lg focus:ring-primary-orange focus:border-primary-orange text-secondary-dark">
+                        <textarea name="message" rows="5" placeholder="Pesan dan Detail Kebutuhan Anda" required
+                            class="w-full p-3 border border-gray-300 rounded-lg focus:ring-primary-orange focus:border-primary-orange text-secondary-dark"></textarea>
+                        <button type="submit"
+                            class="w-full py-3 bg-primary-orange text-white font-semibold rounded-xl shadow-lg hover:bg-orange-700 transition duration-300 transform hover:scale-[1.01]">
+                            Kirim Pesan Sekarang
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-secondary-dark/90 py-10 text-white border-t border-primary-orange/50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid md:grid-cols-4 gap-8 pb-8 border-b border-gray-700">
+                <!-- Kolom 1: Logo & Deskripsi -->
+                <div>
+                    <h5 class="text-2xl font-bold text-primary-orange mb-4">[Nama Anda]</h5>
+                    <p class="text-sm text-gray-400">Membangun solusi digital terbaik dengan fokus pada desain dan kinerja.</p>
+                </div>
+                <!-- Kolom 2: Tautan Cepat -->
+                <div>
+                    <h6 class="font-semibold text-lg mb-4">Tautan Cepat</h6>
+                    <ul class="space-y-2 text-sm">
+                        <li><a href="#about" class="text-gray-400 hover:text-primary-orange transition duration-150">About</a></li>
+                        <li><a href="#services" class="text-gray-400 hover:text-primary-orange transition duration-150">Services</a></li>
+                        <li><a href="#project" class="text-gray-400 hover:text-primary-orange transition duration-150">Project</a></li>
+                        <li><a href="#blog" class="text-gray-400 hover:text-primary-orange transition duration-150">Blog</a></li>
+                    </ul>
+                </div>
+                <!-- Kolom 3: Kontak -->
+                <div>
+                    <h6 class="font-semibold text-lg mb-4">Informasi Kontak</h6>
+                    <p class="text-sm text-gray-400">Email: nama.anda@example.com</p>
+                    <p class="text-sm text-gray-400">Telp: +62 812-3456-7890</p>
+                    <p class="text-sm text-gray-400 mt-2">Lokasi: Jakarta, Indonesia</p>
+                </div>
+                <!-- Kolom 4: Sosial Media -->
+                <div>
+                    <h6 class="font-semibold text-lg mb-4">Ikuti Saya</h6>
+                    <div class="flex space-x-4">
+                        <a href="#" class="text-gray-400 hover:text-primary-orange transition duration-150">
+                            <svg class="w-6 h-6" fill="currentColor" viewBox="0 0 24 24"><path d="M12 2C6.477 2 2 6.484 2 12.017c0 4.402 2.865 8.174 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.157-1.11-1.465-1.11-1.465-.908-.619.069-.605.069-.605 1.003.07 1.531 1.032 1.531 1.032.892 1.529 2.341 1.087 2.91.829.091-.64.354-1.087.643-1.334-2.22-.251-4.555-1.116-4.555-4.94 0-1.093.39-1.988 1.03-2.687-.103-.253-.448-1.274.098-2.651 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0112 6.844c.85.004 1.70.115 2.5.344 1.91-1.296 2.75-1.026 2.75-1.026.546 1.377.202 2.398.098 2.651.64.699 1.03 1.594 1.03 2.687 0 3.834-2.335 4.689-4.564 4.935.359.308.678.92.678 1.855 0 1.334-.012 2.41-.012 2.727 0 .266.18.577.688.484C21.139 20.198 24 16.425 24 12.017 24 6.484 19.522 2 14 2z"></path></svg>
+                        </a>
+                        <a href="#" class="text-gray-400 hover:text-primary-orange transition duration-150">
+                            <svg class="w-6 h-6" fill="currentColor" viewBox="0 0 24 24"><path d="M23.953 4.57a.1.1 0 00-.03-.01.1.1 0 00-.07 0c-1.3.33-2.6.67-3.9.99-.05.01-.1-.01-.15-.02-.15-.04-.3-.07-.45-.1l-.1-.04c-.1-.04-.2-.08-.3-.12-.2-.08-.4-.15-.6-.23-.2-.08-.4-.15-.6-.22-1.7-.58-3.4-.92-5.1-.92-3.1 0-6.2 1.2-8.4 3.4-2.2 2.2-3.4 5.2-3.4 8.4 0 3.1 1.2 6.2 3.4 8.4 2.2 2.2 5.2 3.4 8.4 3.4 3.1 0 6.2-1.2 8.4-3.4 2.2-2.2 3.4-5.2 3.4-8.4 0-1.7-.3-3.4-.9-5.1-.03-.1-.07-.2-.1-.3zm-11.953 17.43c-2.7 0-5.3-1-7.3-3-2-2-3-4.6-3-7.3 0-2.7 1-5.3 3-7.3 2-2 4.6-3 7.3-3 2.7 0 5.3 1 7.3 3 2 2 3 4.6 3 7.3 0 2.7-1 5.3-3 7.3-2 2-4.6 3-7.3 3zM12 7c-2.7 0-5 2.3-5 5s2.3 5 5 5 5-2.3 5-5-2.3-5-5-5zm0 8c-1.7 0-3-1.3-3-3s1.3-3 3-3 3 1.3 3 3-1.3 3-3 3z"></path></svg>
+                        </a>
+                        <!-- Tambahkan ikon lain sesuai kebutuhan (LinkedIn, Twitter, dll.) -->
+                    </div>
+                </div>
+            </div>
+            <!-- Hak Cipta -->
+            <div class="text-center pt-8 text-sm text-gray-500">
+                &copy; 2025 [Nama Anda]. All rights reserved. Dibuat dengan semangat dan Tailwind CSS.
+            </div>
+        </div>
+    </footer>
+
+    <!-- JavaScript untuk Fungsi "Kembali ke Atas" (Back to Top) dan FAQ -->
+    <script>
+        // --- Fungsi Kembali ke Atas ---
+        const backToTopBtn = document.getElementById('backToTop');
+
+        window.onscroll = function() {
+            // Tampilkan tombol jika scroll lebih dari 300px
+            if (document.body.scrollTop > 300 || document.documentElement.scrollTop > 300) {
+                backToTopBtn.classList.remove('opacity-0', 'invisible');
+                backToTopBtn.classList.add('opacity-100', 'visible');
+            } else {
+                backToTopBtn.classList.remove('opacity-100', 'visible');
+                backToTopBtn.classList.add('opacity-0', 'invisible');
+            }
+        };
+
+        backToTopBtn.onclick = function() {
+            // Scroll ke posisi atas dengan animasi halus
+            window.scrollTo({ top: 0, behavior: 'smooth' });
+        };
+
+        // --- Fungsi FAQ Toggle ---
+        function toggleFaq(id) {
+            const content = document.getElementById(`content-${id}`);
+            const icon = document.getElementById(`icon-${id}`);
+
+            if (content.classList.contains('hidden')) {
+                // Sembunyikan semua yang lain (opsional, untuk tampilan accordion)
+                document.querySelectorAll('[id^="content-"]').forEach(el => {
+                    if (el !== content && !el.classList.contains('hidden')) {
+                         el.classList.add('hidden');
+                         document.getElementById(`icon-${el.id.split('-')[1]}`).textContent = '+';
+                    }
+                });
+                
+                // Tampilkan yang diklik
+                content.classList.remove('hidden');
+                icon.textContent = '-';
+            } else {
+                // Sembunyikan yang diklik
+                content.classList.add('hidden');
+                icon.textContent = '+';
+            }
+        }
+    </script>
+
+</body>
+</html>
